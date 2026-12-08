@@ -1,0 +1,3 @@
+pnpm readme:check
+pnpm verify:offline
+pnpm test

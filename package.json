@@ -1,0 +1,24 @@
+{
+  "name": "awesome-cozy-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Curated, automatically verified showcase of open-source games, 3D/VR/AR experiences, simulations, and tools built with Cozy UI.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Cozy-UI-Framework/awesome-cozy-ui.git"
+  },
+  "scripts": {
+    "prepare": "husky",
+    "readme:sync": "node scripts/sync-readme.mjs",
+    "readme:check": "node scripts/sync-readme.mjs --check",
+    "verify": "node scripts/verify-awesome.mjs",
+    "verify:offline": "node scripts/verify-awesome.mjs --offline",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  },
+  "packageManager": "pnpm@12.11.2"
+}

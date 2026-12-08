@@ -1,0 +1,95 @@
+{
+  "$schema": "./projects.schema.json",
+  "categories": [
+    {
+      "id": "3d-spatial",
+      "title": "3D / VR / AR & Spatial",
+      "description": "WebGL, React Three Fiber, VR and AR apps using Cozy Spatial or 3D + 2D hybrid HUDs."
+    },
+    {
+      "id": "2d-games",
+      "title": "Playable 2D Games",
+      "description": "Open-source web games built with Cozy UI components and the Cozy Game Kit."
+    },
+    {
+      "id": "simulations",
+      "title": "Simulations & Dashboards",
+      "description": "Interactive control rooms, sandboxes and telemetry apps powered by Cozy controls."
+    },
+    {
+      "id": "tools-templates",
+      "title": "Starters, Tools & Templates",
+      "description": "Open-source game starters, editors, themes and templates built around Cozy UI."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "cozy-pump-station",
+      "name": "Pump Station (3D / VR / AR)",
+      "tagline": "3D pump station with a Test button and a pressure gauge mounted on the machine, a synced 2D schematic, chart and inspector panel, plus VR and AR placement modes.",
+      "category": "3d-spatial",
+      "repoUrl": "https://github.com/Cozy-UI-Framework/cozy-ui",
+      "liveUrl": "https://cozy-ui-framework.github.io/cozy-ui/demos/pump-station/",
+      "license": "MIT",
+      "cozyUsage": "in-repo",
+      "cozyProofPath": "src/docs/examples/demo-pump-station.tsx",
+      "author": {
+        "name": "0xtrou",
+        "github": "0xtrou"
+      },
+      "tags": ["3d", "webxr", "spatial", "simulation", "official"],
+      "official": true
+    },
+    {
+      "slug": "cozy-tiny-farm",
+      "name": "Tiny Farm",
+      "tagline": "Idle farming web game: plant crops, wait for them to grow, harvest, buy upgrades in a sheet and pick a reward card when you level up.",
+      "category": "2d-games",
+      "repoUrl": "https://github.com/Cozy-UI-Framework/cozy-ui",
+      "liveUrl": "https://cozy-ui-framework.github.io/cozy-ui/demos/tiny-farm/",
+      "license": "MIT",
+      "cozyUsage": "in-repo",
+      "cozyProofPath": "src/docs/examples/demo-farm.tsx",
+      "author": {
+        "name": "0xtrou",
+        "github": "0xtrou"
+      },
+      "tags": ["farming", "idle", "game-kit", "official"],
+      "official": true
+    },
+    {
+      "slug": "cozy-memory-match",
+      "name": "Memory Match",
+      "tagline": "Card-flipping memory puzzle: cards flip in 3D, matches wobble, and a dialog scores you with stars.",
+      "category": "2d-games",
+      "repoUrl": "https://github.com/Cozy-UI-Framework/cozy-ui",
+      "liveUrl": "https://cozy-ui-framework.github.io/cozy-ui/demos/memory-match/",
+      "license": "MIT",
+      "cozyUsage": "in-repo",
+      "cozyProofPath": "src/docs/examples/demo-memory.tsx",
+      "author": {
+        "name": "0xtrou",
+        "github": "0xtrou"
+      },
+      "tags": ["puzzle", "cards", "game-kit", "official"],
+      "official": true
+    },
+    {
+      "slug": "cozy-bop-the-mole",
+      "name": "Bop the Mole",
+      "tagline": "Reflex arcade game: tap the moles before they hide, 30 seconds a round, three difficulties, a timer bar and a score dialog.",
+      "category": "2d-games",
+      "repoUrl": "https://github.com/Cozy-UI-Framework/cozy-ui",
+      "liveUrl": "https://cozy-ui-framework.github.io/cozy-ui/demos/bop-the-mole/",
+      "license": "MIT",
+      "cozyUsage": "in-repo",
+      "cozyProofPath": "src/docs/examples/demo-mole.tsx",
+      "author": {
+        "name": "0xtrou",
+        "github": "0xtrou"
+      },
+      "tags": ["arcade", "reflex", "game-kit", "official"],
+      "official": true
+    }
+  ]
+}

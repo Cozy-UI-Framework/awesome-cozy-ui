@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Cozy UI Documentation & Playground
+    url: https://framework.solo.engineer/cozy-ui/
+    about: Browse Cozy UI components, Game Kit, Cozy Spatial, and interactive Playground demos.
+  - name: Cozy UI Main Repository
+    url: https://github.com/Cozy-UI-Framework/cozy-ui
+    about: Report Cozy UI component bugs or request new components in the core library repo.

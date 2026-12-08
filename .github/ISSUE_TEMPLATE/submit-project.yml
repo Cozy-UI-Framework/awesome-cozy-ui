@@ -1,0 +1,144 @@
+name: Submit a Cozy UI Project
+description: Submit your open-source game, 3D/VR/AR experience, simulation, or template built with Cozy UI for automated verification.
+title: "[Submit]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your project with the **Awesome Cozy UI** showcase!
+        An automated workflow will verify your **public GitHub repository**, **OSI open-source license**, **live playable URL**, and **Cozy UI usage** as soon as you submit.
+
+  - type: input
+    id: name
+    attributes:
+      label: Project Name
+      description: Short display name for your game, simulation, or tool (2-80 characters).
+      placeholder: Cozy Harvest RPG
+    validations:
+      required: true
+
+  - type: textarea
+    id: tagline
+    attributes:
+      label: Short Description / Tagline
+      description: One concise sentence describing what players or users do (10-220 characters).
+      placeholder: A cozy top-down farming RPG featuring drag-and-drop inventory, crafting benches, and live day-night quests.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Choose the section where your project fits best.
+      options:
+        - Playable 2D Games
+        - 3D / VR / AR & Spatial
+        - Simulations & Dashboards
+        - Starters, Tools & Templates
+    validations:
+      required: true
+
+  - type: input
+    id: repoUrl
+    attributes:
+      label: Open-Source GitHub Repository URL
+      description: Must be a public GitHub repository with an OSI-approved LICENSE file at the root.
+      placeholder: https://github.com/your-handle/cozy-harvest-rpg
+    validations:
+      required: true
+
+  - type: input
+    id: liveUrl
+    attributes:
+      label: Live Playable / Demo URL
+      description: Public HTTPS URL where anyone can play or try the project (no localhost or private links).
+      placeholder: https://cozy-harvest-rpg.vercel.app
+    validations:
+      required: true
+
+  - type: dropdown
+    id: license
+    attributes:
+      label: OSI Open-Source License (SPDX)
+      description: Must match the LICENSE file detected by GitHub in your repository.
+      options:
+        - MIT
+        - Apache-2.0
+        - BSD-3-Clause
+        - BSD-2-Clause
+        - ISC
+        - MPL-2.0
+        - GPL-3.0
+        - GPL-2.0
+        - LGPL-3.0
+        - AGPL-3.0
+        - Unlicense
+        - CC0-1.0
+        - Zlib
+        - 0BSD
+    validations:
+      required: true
+
+  - type: dropdown
+    id: cozyUsage
+    attributes:
+      label: How does it use Cozy UI?
+      description: Primary Cozy UI integration method in your project.
+      options:
+        - npm (@0xtrou/cozy-ui)
+        - shadcn GitHub Registry (Cozy-UI-Framework/cozy-ui/...)
+        - Cozy Spatial (@0xtrou/cozy-ui/spatial)
+        - CSS only (cozy.css / cz-*)
+    validations:
+      required: true
+
+  - type: input
+    id: cozyProofPath
+    attributes:
+      label: Cozy UI Proof File Path (optional)
+      description: Repo-relative path to a file that imports or uses Cozy UI (helpful for monorepos, e.g. apps/web/package.json or src/App.tsx).
+      placeholder: package.json
+    validations:
+      required: false
+
+  - type: input
+    id: previewImage
+    attributes:
+      label: Preview Screenshot / GIF URL (optional)
+      description: Direct HTTPS link to a PNG, JPEG, WebP, or GIF preview image.
+      placeholder: https://raw.githubusercontent.com/your-handle/cozy-harvest-rpg/main/preview.png
+    validations:
+      required: false
+
+  - type: input
+    id: tags
+    attributes:
+      label: Tags (comma-separated)
+      description: 1 to 6 lowercase keywords separated by commas.
+      placeholder: rpg, farming, game-kit, spatial
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: Author Display Name (optional)
+      description: Defaults to your GitHub username if left blank.
+      placeholder: Your Name or Studio
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Verification Checklist
+      description: Confirm all requirements before submitting.
+      options:
+        - label: The repository is public and uses an OSI-approved open-source license.
+          required: true
+        - label: The live URL is playable/accessible over HTTPS without paywalls or login blockers.
+          required: true
+        - label: The project genuinely uses Cozy UI (verifiable in the repository source or manifests).
+          required: true
